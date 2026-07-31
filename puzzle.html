@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>I Am Puzzled — Feras Nabulsi</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="stylesheet" href="assets/puzzle.css" />
+</head>
+<body class="puzzle-page">
+  <div class="page-shell puzzle-shell">
+    <header class="site-header">
+      <div class="brand">
+        <div>
+          <p class="eyebrow">Mini Game</p>
+          <h1 class="puzzle-title">I Am Puzzled</h1>
+          <p class="subheading">Slide the tiles, beat the clock.</p>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#work">Work</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="puzzle-main">
+      <section class="puzzle-panel">
+        <div class="puzzle-status-row">
+          <div class="timer-display" id="timerDisplay" aria-live="polite">2:00</div>
+          <button type="button" class="btn btn-secondary btn-small" id="restartBtn">New Game</button>
+        </div>
+
+        <div class="puzzle-board" id="puzzleBoard" role="group" aria-label="Sliding puzzle board"></div>
+
+        <p class="puzzle-message" id="puzzleMessage" aria-live="polite"></p>
+      </section>
+
+      <section class="rating-panel" id="ratingPanel">
+        <div class="section-intro">
+          <p class="eyebrow">Rate it</p>
+          <h3>How was the puzzle?</h3>
+        </div>
+        <div class="stars" id="starRating" role="radiogroup" aria-label="Star rating">
+          <button type="button" class="star" data-value="1" role="radio" aria-checked="false" aria-label="1 star">★</button>
+          <button type="button" class="star" data-value="2" role="radio" aria-checked="false" aria-label="2 stars">★</button>
+          <button type="button" class="star" data-value="3" role="radio" aria-checked="false" aria-label="3 stars">★</button>
+          <button type="button" class="star" data-value="4" role="radio" aria-checked="false" aria-label="4 stars">★</button>
+          <button type="button" class="star" data-value="5" role="radio" aria-checked="false" aria-label="5 stars">★</button>
+        </div>
+        <p class="rating-summary" id="ratingSummary"></p>
+      </section>
+
+      <section class="comments-panel">
+        <div class="section-intro">
+          <p class="eyebrow">Comments</p>
+          <h3>Say something</h3>
+        </div>
+        <form id="commentForm" class="comment-form">
+          <textarea id="commentInput" maxlength="200" placeholder="Leave a comment..." aria-label="Comment"></textarea>
+          <div class="comment-form-footer">
+            <span class="char-counter" id="charCounter">200 characters left</span>
+            <button type="submit" class="btn btn-primary btn-small">Post</button>
+          </div>
+        </form>
+        <ul class="comment-list" id="commentList"></ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Designed by Feras • Simple, bold, human-focused design.</p>
+    </footer>
+  </div>
+
+  <script src="assets/puzzle.js"></script>
+</body>
+</html>
